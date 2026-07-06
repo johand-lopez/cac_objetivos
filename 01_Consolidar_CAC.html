@@ -9,7 +9,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
 
-    <title>Fase 2: Consolidación de datos CAC (2020–2024) &#8212; Estudio ERC Colombia 2020-2024</title>
+    <title>1. Consolidación de datos CAC (2020–2024) &#8212; Estudio ERC Colombia 2020-2024</title>
   
   
   
@@ -65,6 +65,8 @@ const thebe_selector_output = ".output, .cell_output"
     <script>DOCUMENTATION_OPTIONS.pagename = '01_Consolidar_CAC';</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="2. Limpieza y estructuración de población DANE (2020–2024)" href="02_limpiar_poblacion_dane.html" />
+    <link rel="prev" title="Estudio Espacio-Temporal de la Enfermedad Renal Crónica en Colombia 2020–2024" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -155,11 +157,17 @@ const thebe_selector_output = ".output, .cell_output"
                 </a>
             </li>
         </ul>
-        <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="07_descriptivo_OE1_estatico_completo.html">Análisis descriptivo de la distribución geográfica y la tendencia temporal de la enfermedad renal crónica en Colombia, 2020-2024 (OE1)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="08_gestion_riesgo_OE2_estatico_v2.html">Indicadores de gestión del riesgo clínico de la ERC en Colombia, 2020-2024 (OE2)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="09_variables_contextuales_OE3_estatico.html">Variables contextuales externas y su relación ecológica con la ERC (OE3)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="10_concordancia_espacial_fase11_estatico.html">Fase 11 — Concordancia Espacial y Autocorrelación: Outcomes ERC vs. Covariables</a></li>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">1. Consolidación de datos CAC (2020–2024)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_limpiar_poblacion_dane.html">2. Limpieza y estructuración de población DANE (2020–2024)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_limpiar_irca.html">3. Limpieza y estructuración de IRCA (2020–2024)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_procesar_cobertura_aseguramiento_CORREGIDO_v3.html">4. Procesamiento de cobertura de aseguramiento (2020–2024)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_ipm_procesamiento.html">5. Procesamiento de IPM (Índice de Pobreza Multidimensional) (2020–2024)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_integracion_fuentes_CORREGIDO.html">6. Integración de todas las fuentes (2020–2024)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_descriptivo_OE1_estatico_completo.html">7. Análisis descriptivo de la distribución geográfica y la tendencia temporal de la enfermedad renal crónica en Colombia, 2020-2024 (OE1)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_gestion_riesgo_OE2_estatico_v2.html">8. Indicadores de gestión del riesgo clínico de la ERC en Colombia, 2020-2024 (OE2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_variables_contextuales_OE3_estatico.html">9. Variables contextuales externas y su relación ecológica con la ERC (OE3)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_concordancia_espacial_fase11_estatico_2.html">10. Concordancia Espacial y Autocorrelación: Outcomes ERC vs. Covariables</a></li>
 </ul>
 
     </div>
@@ -360,7 +368,7 @@ document.write(`
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Fase 2: Consolidación de datos CAC (2020–2024)</h1>
+    <h1>1. Consolidación de datos CAC (2020–2024)</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -431,8 +439,8 @@ document.write(`
 <div id="searchbox"></div>
                 <article class="bd-article" role="main">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="fase-2-consolidacion-de-datos-cac-20202024">
-<h1>Fase 2: Consolidación de datos CAC (2020–2024)<a class="headerlink" href="#fase-2-consolidacion-de-datos-cac-20202024" title="Permalink to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="consolidacion-de-datos-cac-20202024">
+<h1>1. Consolidación de datos CAC (2020–2024)<a class="headerlink" href="#consolidacion-de-datos-cac-20202024" title="Permalink to this heading">#</a></h1>
 <p><strong>Objetivo:</strong> Cargar, consolidar y limpiar los dos archivos históricos de la CAC
 (<em>INDGR</em> y <em>MM</em>), extraer códigos DANE, y producir dos datasets procesados
 con columnas de municipio y departamento para facilitar merges posteriores
@@ -3048,6 +3056,24 @@ Categoría         object
   
     <div class="footer-article-item"><!-- Previous / next buttons -->
 <div class="prev-next-area">
+    <a class="left-prev"
+       href="intro.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Estudio Espacio-Temporal de la Enfermedad Renal Crónica en Colombia 2020–2024</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="02_limpiar_poblacion_dane.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">2. Limpieza y estructuración de población DANE (2020–2024)</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
 </div></div>
   
 </div>
