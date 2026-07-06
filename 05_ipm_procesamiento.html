@@ -1,0 +1,992 @@
+
+
+<!DOCTYPE html>
+
+
+<html lang="en" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+    <title>Fase 6: Procesamiento de IPM (Índice de Pobreza Multidimensional) (2020–2024) &#8212; Estudio ERC Colombia 2020-2024</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=e353d410970836974a52" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=e353d410970836974a52" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" href="_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=e353d410970836974a52" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52" />
+
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/clipboard.min.js"></script>
+    <script src="_static/copybutton.js"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
+const thebe_selector = ".thebe,.cell"
+const thebe_selector_input = "pre"
+const thebe_selector_output = ".output, .cell_output"
+</script>
+    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '05_ipm_procesamiento';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__primary"
+          id="__primary"/>
+  <label class="overlay overlay-primary" for="__primary"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__secondary"
+          id="__secondary"/>
+  <label class="overlay overlay-secondary" for="__secondary"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+  
+    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
+    </nav>
+  
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="Logo image"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="Logo image"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Estudio Espacio-Temporal de la Enfermedad Renal Crónica en Colombia 2020–2024
+                </a>
+            </li>
+        </ul>
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="07_descriptivo_OE1_estatico_completo.html">Análisis descriptivo de la distribución geográfica y la tendencia temporal de la enfermedad renal crónica en Colombia, 2020-2024 (OE1)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_gestion_riesgo_OE2_estatico_v2.html">Indicadores de gestión del riesgo clínico de la ERC en Colombia, 2020-2024 (OE2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_variables_contextuales_OE3_estatico.html">Variables contextuales externas y su relación ecológica con la ERC (OE3)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_concordancia_espacial_fase11_estatico.html">Fase 11 — Concordancia Espacial y Autocorrelación: Outcomes ERC vs. Covariables</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</label></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/edit/master/docs/05_ipm_procesamiento.ipynb" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2F05_ipm_procesamiento.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/05_ipm_procesamiento.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+<script>
+document.write(`
+  <button class="theme-switch-button btn btn-sm btn-outline-primary navbar-btn rounded-circle" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch" data-mode="light"><i class="fa-solid fa-sun"></i></span>
+    <span class="theme-switch" data-mode="dark"><i class="fa-solid fa-moon"></i></span>
+    <span class="theme-switch" data-mode="auto"><i class="fa-solid fa-circle-half-stroke"></i></span>
+  </button>
+`);
+</script>
+
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </button>
+`);
+</script>
+<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</label>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Fase 6: Procesamiento de IPM (Índice de Pobreza Multidimensional) (2020–2024)</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estructura-del-archivo-fuente">Estructura del archivo fuente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuracion">1. Configuración</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diccionarios-de-departamentos">2. Diccionarios de departamentos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funcion-de-normalizacion">3. Función de normalización</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargar-el-archivo-crudo">4. Cargar el archivo crudo</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#detectar-columnas-de-anos-dinamicamente">5. Detectar columnas de años dinámicamente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#extraer-datos-de-ipm-por-departamento-ano">6. Extraer datos de IPM por departamento-año</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#asignar-codigo-dane">7. Asignar código DANE</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-final">8. Dataset final</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-final">9. Validación final</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#guardar-archivo-procesado">10. Guardar archivo procesado</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article" role="main">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="fase-6-procesamiento-de-ipm-indice-de-pobreza-multidimensional-20202024">
+<h1>Fase 6: Procesamiento de IPM (Índice de Pobreza Multidimensional) (2020–2024)<a class="headerlink" href="#fase-6-procesamiento-de-ipm-indice-de-pobreza-multidimensional-20202024" title="Permalink to this heading">#</a></h1>
+<p><strong>Objetivo:</strong> Extraer la Incidencia de Pobreza Multidimensional (IPM) por
+departamento y año desde el archivo oficial del DANE.</p>
+<section id="estructura-del-archivo-fuente">
+<h2>Estructura del archivo fuente<a class="headerlink" href="#estructura-del-archivo-fuente" title="Permalink to this heading">#</a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Fila</span> <span class="mi">11</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">,</span> <span class="mi">2018</span><span class="p">,</span> <span class="n">nan</span><span class="p">,</span> <span class="n">nan</span><span class="p">,</span> <span class="mi">2019</span><span class="p">,</span> <span class="n">nan</span><span class="p">,</span> <span class="n">nan</span><span class="p">,</span> <span class="s1">&#39;2020**&#39;</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+<span class="n">Fila</span> <span class="mi">12</span><span class="p">:</span> <span class="p">[</span><span class="n">nan</span><span class="p">,</span> <span class="s1">&#39;Total&#39;</span><span class="p">,</span> <span class="s1">&#39;Cabeceras&#39;</span><span class="p">,</span> <span class="s1">&#39;Rural&#39;</span><span class="p">,</span> <span class="s1">&#39;Total&#39;</span><span class="p">,</span> <span class="s1">&#39;Cabeceras&#39;</span><span class="p">,</span> <span class="s1">&#39;Rural&#39;</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+<span class="n">Fila</span> <span class="mi">13</span><span class="p">:</span> <span class="n">datos</span> <span class="p">(</span><span class="n">Antioquia</span><span class="p">,</span> <span class="mf">15.3</span><span class="p">,</span> <span class="o">...</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Los años están en la <strong>misma fila</strong> que <code class="docutils literal notranslate"><span class="pre">'Departamento'</span></code> (col 0).
+Los sub-encabezados <code class="docutils literal notranslate"><span class="pre">'Total'</span></code>/<code class="docutils literal notranslate"><span class="pre">'Cabeceras'</span></code>/<code class="docutils literal notranslate"><span class="pre">'Rural'</span></code> están una fila más abajo.</p>
+</section>
+<section id="configuracion">
+<h2>1. Configuración<a class="headerlink" href="#configuracion" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">pathlib</span> <span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">import</span> <span class="nn">re</span>
+<span class="kn">import</span> <span class="nn">unicodedata</span>
+
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
+
+<span class="c1"># Nueva Ruta Base Principal adaptada a tus datos crudos</span>
+<span class="n">RUTA_DATOS</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span>
+    <span class="s2">&quot;C:/Users/johan/OneDrive - Universidad del Norte&quot;</span>
+    <span class="s2">&quot;/Escritorio/proyecto universidad&quot;</span>
+    <span class="s2">&quot;/Cac Actualizado/datos crudos&quot;</span>
+<span class="p">)</span>
+
+<span class="c1"># Ruta hacia la carpeta de datos procesados</span>
+<span class="n">RUTA_PROCESSED</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span>
+    <span class="s2">&quot;C:/Users/johan/OneDrive - Universidad del Norte&quot;</span>
+    <span class="s2">&quot;/Escritorio/proyecto universidad&quot;</span>
+    <span class="s2">&quot;/Cac Actualizado/datos listos/processed&quot;</span>
+<span class="p">)</span>
+<span class="n">RUTA_PROCESSED</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># El archivo de IPM mantiene la subcarpeta &#39;ipm&#39; dentro de tus datos crudos</span>
+<span class="n">RUTA_IPM</span> <span class="o">=</span> <span class="n">RUTA_DATOS</span> <span class="o">/</span> <span class="s2">&quot;ipm&quot;</span> <span class="o">/</span> <span class="s2">&quot;anex-PMultidimensional-Departamental-2024.xlsx&quot;</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="diccionarios-de-departamentos">
+<h2>2. Diccionarios de departamentos<a class="headerlink" href="#diccionarios-de-departamentos" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">DEPT_NOMBRE_A_COD</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;AMAZONAS&quot;</span><span class="p">:</span> <span class="s2">&quot;91&quot;</span><span class="p">,</span>           <span class="s2">&quot;ANTIOQUIA&quot;</span><span class="p">:</span> <span class="s2">&quot;05&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;ARAUCA&quot;</span><span class="p">:</span> <span class="s2">&quot;81&quot;</span><span class="p">,</span>             <span class="s2">&quot;ATLANTICO&quot;</span><span class="p">:</span> <span class="s2">&quot;08&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;BOGOTA&quot;</span><span class="p">:</span> <span class="s2">&quot;11&quot;</span><span class="p">,</span>             <span class="s2">&quot;BOGOTA D C&quot;</span><span class="p">:</span> <span class="s2">&quot;11&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;BOLIVAR&quot;</span><span class="p">:</span> <span class="s2">&quot;13&quot;</span><span class="p">,</span>            <span class="s2">&quot;BOYACA&quot;</span><span class="p">:</span> <span class="s2">&quot;15&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;CALDAS&quot;</span><span class="p">:</span> <span class="s2">&quot;17&quot;</span><span class="p">,</span>             <span class="s2">&quot;CAQUETA&quot;</span><span class="p">:</span> <span class="s2">&quot;18&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;CASANARE&quot;</span><span class="p">:</span> <span class="s2">&quot;85&quot;</span><span class="p">,</span>           <span class="s2">&quot;CAUCA&quot;</span><span class="p">:</span> <span class="s2">&quot;19&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;CESAR&quot;</span><span class="p">:</span> <span class="s2">&quot;20&quot;</span><span class="p">,</span>              <span class="s2">&quot;CHOCO&quot;</span><span class="p">:</span> <span class="s2">&quot;27&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;CORDOBA&quot;</span><span class="p">:</span> <span class="s2">&quot;23&quot;</span><span class="p">,</span>            <span class="s2">&quot;CUNDINAMARCA&quot;</span><span class="p">:</span> <span class="s2">&quot;25&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;GUAINIA&quot;</span><span class="p">:</span> <span class="s2">&quot;94&quot;</span><span class="p">,</span>            <span class="s2">&quot;GUAVIARE&quot;</span><span class="p">:</span> <span class="s2">&quot;95&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;HUILA&quot;</span><span class="p">:</span> <span class="s2">&quot;41&quot;</span><span class="p">,</span>              <span class="s2">&quot;LA GUAJIRA&quot;</span><span class="p">:</span> <span class="s2">&quot;44&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;MAGDALENA&quot;</span><span class="p">:</span> <span class="s2">&quot;47&quot;</span><span class="p">,</span>          <span class="s2">&quot;META&quot;</span><span class="p">:</span> <span class="s2">&quot;50&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;NARINO&quot;</span><span class="p">:</span> <span class="s2">&quot;52&quot;</span><span class="p">,</span>             <span class="s2">&quot;NORTE DE SANTANDER&quot;</span><span class="p">:</span> <span class="s2">&quot;54&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;NORTE SANTANDER&quot;</span><span class="p">:</span> <span class="s2">&quot;54&quot;</span><span class="p">,</span>    <span class="s2">&quot;PUTUMAYO&quot;</span><span class="p">:</span> <span class="s2">&quot;86&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;QUINDIO&quot;</span><span class="p">:</span> <span class="s2">&quot;63&quot;</span><span class="p">,</span>            <span class="s2">&quot;RISARALDA&quot;</span><span class="p">:</span> <span class="s2">&quot;66&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;SAN ANDRES&quot;</span><span class="p">:</span> <span class="s2">&quot;88&quot;</span><span class="p">,</span>         <span class="s2">&quot;SANTANDER&quot;</span><span class="p">:</span> <span class="s2">&quot;68&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;SUCRE&quot;</span><span class="p">:</span> <span class="s2">&quot;70&quot;</span><span class="p">,</span>              <span class="s2">&quot;TOLIMA&quot;</span><span class="p">:</span> <span class="s2">&quot;73&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;VALLE DEL CAUCA&quot;</span><span class="p">:</span> <span class="s2">&quot;76&quot;</span><span class="p">,</span>    <span class="s2">&quot;VAUPES&quot;</span><span class="p">:</span> <span class="s2">&quot;97&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;VICHADA&quot;</span><span class="p">:</span> <span class="s2">&quot;99&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="n">DEPT_COD_A_NOMBRE</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;91&quot;</span><span class="p">:</span> <span class="s2">&quot;Amazonas&quot;</span><span class="p">,</span>           <span class="s2">&quot;05&quot;</span><span class="p">:</span> <span class="s2">&quot;Antioquia&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;81&quot;</span><span class="p">:</span> <span class="s2">&quot;Arauca&quot;</span><span class="p">,</span>             <span class="s2">&quot;08&quot;</span><span class="p">:</span> <span class="s2">&quot;Atlántico&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;11&quot;</span><span class="p">:</span> <span class="s2">&quot;Bogotá, D.C.&quot;</span><span class="p">,</span>       <span class="s2">&quot;13&quot;</span><span class="p">:</span> <span class="s2">&quot;Bolívar&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;15&quot;</span><span class="p">:</span> <span class="s2">&quot;Boyacá&quot;</span><span class="p">,</span>             <span class="s2">&quot;17&quot;</span><span class="p">:</span> <span class="s2">&quot;Caldas&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;18&quot;</span><span class="p">:</span> <span class="s2">&quot;Caquetá&quot;</span><span class="p">,</span>            <span class="s2">&quot;85&quot;</span><span class="p">:</span> <span class="s2">&quot;Casanare&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;19&quot;</span><span class="p">:</span> <span class="s2">&quot;Cauca&quot;</span><span class="p">,</span>              <span class="s2">&quot;20&quot;</span><span class="p">:</span> <span class="s2">&quot;Cesar&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;27&quot;</span><span class="p">:</span> <span class="s2">&quot;Chocó&quot;</span><span class="p">,</span>              <span class="s2">&quot;23&quot;</span><span class="p">:</span> <span class="s2">&quot;Córdoba&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;25&quot;</span><span class="p">:</span> <span class="s2">&quot;Cundinamarca&quot;</span><span class="p">,</span>       <span class="s2">&quot;94&quot;</span><span class="p">:</span> <span class="s2">&quot;Guainía&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;95&quot;</span><span class="p">:</span> <span class="s2">&quot;Guaviare&quot;</span><span class="p">,</span>           <span class="s2">&quot;41&quot;</span><span class="p">:</span> <span class="s2">&quot;Huila&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;44&quot;</span><span class="p">:</span> <span class="s2">&quot;La Guajira&quot;</span><span class="p">,</span>         <span class="s2">&quot;47&quot;</span><span class="p">:</span> <span class="s2">&quot;Magdalena&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;50&quot;</span><span class="p">:</span> <span class="s2">&quot;Meta&quot;</span><span class="p">,</span>               <span class="s2">&quot;52&quot;</span><span class="p">:</span> <span class="s2">&quot;Nariño&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;54&quot;</span><span class="p">:</span> <span class="s2">&quot;Norte de Santander&quot;</span><span class="p">,</span> <span class="s2">&quot;86&quot;</span><span class="p">:</span> <span class="s2">&quot;Putumayo&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;63&quot;</span><span class="p">:</span> <span class="s2">&quot;Quindío&quot;</span><span class="p">,</span>            <span class="s2">&quot;66&quot;</span><span class="p">:</span> <span class="s2">&quot;Risaralda&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;88&quot;</span><span class="p">:</span> <span class="s2">&quot;San Andrés&quot;</span><span class="p">,</span>         <span class="s2">&quot;68&quot;</span><span class="p">:</span> <span class="s2">&quot;Santander&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;70&quot;</span><span class="p">:</span> <span class="s2">&quot;Sucre&quot;</span><span class="p">,</span>              <span class="s2">&quot;73&quot;</span><span class="p">:</span> <span class="s2">&quot;Tolima&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;76&quot;</span><span class="p">:</span> <span class="s2">&quot;Valle del Cauca&quot;</span><span class="p">,</span>    <span class="s2">&quot;97&quot;</span><span class="p">:</span> <span class="s2">&quot;Vaupés&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;99&quot;</span><span class="p">:</span> <span class="s2">&quot;Vichada&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="funcion-de-normalizacion">
+<h2>3. Función de normalización<a class="headerlink" href="#funcion-de-normalizacion" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">normalizar</span><span class="p">(</span><span class="n">texto</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="n">texto</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">texto</span><span class="p">)</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">texto</span> <span class="o">=</span> <span class="n">unicodedata</span><span class="o">.</span><span class="n">normalize</span><span class="p">(</span><span class="s1">&#39;NFKD&#39;</span><span class="p">,</span> <span class="n">texto</span><span class="p">)</span>
+    <span class="n">texto</span> <span class="o">=</span> <span class="s1">&#39;&#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">texto</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">unicodedata</span><span class="o">.</span><span class="n">combining</span><span class="p">(</span><span class="n">c</span><span class="p">))</span>
+    <span class="n">texto</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;[,\.\-\(\)]&#39;</span><span class="p">,</span> <span class="s1">&#39; &#39;</span><span class="p">,</span> <span class="n">texto</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;\s+&#39;</span><span class="p">,</span> <span class="s1">&#39; &#39;</span><span class="p">,</span> <span class="n">texto</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="cargar-el-archivo-crudo">
+<h2>4. Cargar el archivo crudo<a class="headerlink" href="#cargar-el-archivo-crudo" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_raw</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="n">RUTA_IPM</span><span class="p">,</span> <span class="n">sheet_name</span><span class="o">=</span><span class="s2">&quot;IPM_Departamentos&quot;</span><span class="p">,</span> <span class="n">header</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Dimensiones: </span><span class="si">{</span><span class="n">df_raw</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Dimensiones: (54, 22)
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="detectar-columnas-de-anos-dinamicamente">
+<h2>5. Detectar columnas de años dinámicamente<a class="headerlink" href="#detectar-columnas-de-anos-dinamicamente" title="Permalink to this heading">#</a></h2>
+<p>Se localiza la fila con <code class="docutils literal notranslate"><span class="pre">'Departamento'</span></code> en col 0. Los años están en esa misma
+fila (cols 1+); los sub-encabezados <code class="docutils literal notranslate"><span class="pre">'Total'</span></code>/<code class="docutils literal notranslate"><span class="pre">'Cabeceras'</span></code>/<code class="docutils literal notranslate"><span class="pre">'Rural'</span></code> están
+una fila después. Los datos empiezan dos filas después.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fila_header</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span>
+    <span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">df_raw</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+    <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">df_raw</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="mi">0</span><span class="p">])</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;Departamento&#39;</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fila de años (= fila &#39;Departamento&#39;): </span><span class="si">{</span><span class="n">fila_header</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fila de sub-encabezados:              </span><span class="si">{</span><span class="n">fila_header</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Primera fila de datos:                </span><span class="si">{</span><span class="n">fila_header</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="n">fila_años</span>    <span class="o">=</span> <span class="n">df_raw</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">fila_header</span><span class="p">,</span> <span class="p">:]</span>
+<span class="n">fila_subhead</span> <span class="o">=</span> <span class="n">df_raw</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">fila_header</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="p">:]</span>
+
+<span class="n">años_columnas</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">col_idx</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">df_raw</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]):</span>
+    <span class="n">val_año</span> <span class="o">=</span> <span class="n">fila_años</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">col_idx</span><span class="p">]</span>
+    <span class="n">val_sub</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">fila_subhead</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">col_idx</span><span class="p">])</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">pd</span><span class="o">.</span><span class="n">isna</span><span class="p">(</span><span class="n">val_año</span><span class="p">)</span> <span class="ow">or</span> <span class="n">val_sub</span> <span class="o">!=</span> <span class="s1">&#39;Total&#39;</span><span class="p">:</span>
+        <span class="k">continue</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">año</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">val_año</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;*&#39;</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()))</span>
+        <span class="k">if</span> <span class="mi">2020</span> <span class="o">&lt;=</span> <span class="n">año</span> <span class="o">&lt;=</span> <span class="mi">2024</span><span class="p">:</span>
+            <span class="n">años_columnas</span><span class="p">[</span><span class="n">año</span><span class="p">]</span> <span class="o">=</span> <span class="n">col_idx</span>
+    <span class="k">except</span> <span class="p">(</span><span class="ne">ValueError</span><span class="p">,</span> <span class="ne">TypeError</span><span class="p">):</span>
+        <span class="k">pass</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Columnas detectadas para 2020-2024:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">año</span><span class="p">,</span> <span class="n">col</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">años_columnas</span><span class="o">.</span><span class="n">items</span><span class="p">()):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">año</span><span class="si">}</span><span class="s2">: columna </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2"> — ejemplo Antioquia: </span><span class="si">{</span><span class="n">df_raw</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">fila_header</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">col</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Fila de años (= fila &#39;Departamento&#39;): 11
+Fila de sub-encabezados:              12
+Primera fila de datos:                13
+
+Columnas detectadas para 2020-2024:
+  2020: columna 7 — ejemplo Antioquia: 14.9
+  2021: columna 10 — ejemplo Antioquia: 14.3
+  2022: columna 13 — ejemplo Antioquia: 10.7
+  2023: columna 16 — ejemplo Antioquia: 9.5
+  2024: columna 19 — ejemplo Antioquia: 10.9
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="extraer-datos-de-ipm-por-departamento-ano">
+<h2>6. Extraer datos de IPM por departamento-año<a class="headerlink" href="#extraer-datos-de-ipm-por-departamento-ano" title="Permalink to this heading">#</a></h2>
+<p>Las keywords de filtro incluyen <code class="docutils literal notranslate"><span class="pre">'actualizado'</span></code> para excluir notas al pie
+como <code class="docutils literal notranslate"><span class="pre">'Actualizado</span> <span class="pre">el</span> <span class="pre">22</span> <span class="pre">de</span> <span class="pre">abril</span> <span class="pre">de</span> <span class="pre">2025'</span></code> que aparecen al final del archivo.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">KEYWORDS_EXCLUIR</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;fuente&#39;</span><span class="p">,</span> <span class="s1">&#39;nota&#39;</span><span class="p">,</span> <span class="s1">&#39;dane&#39;</span><span class="p">,</span> <span class="s1">&#39;encuesta&#39;</span><span class="p">,</span> <span class="s1">&#39;proyeccion&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;cnpv&#39;</span><span class="p">,</span> <span class="s1">&#39;ecv&#39;</span><span class="p">,</span> <span class="s1">&#39;cifras&#39;</span><span class="p">,</span> <span class="s1">&#39;actualizado&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">datos</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">fila_header</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="n">df_raw</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]):</span>
+    <span class="n">depto</span> <span class="o">=</span> <span class="n">df_raw</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">pd</span><span class="o">.</span><span class="n">isna</span><span class="p">(</span><span class="n">depto</span><span class="p">):</span>
+        <span class="k">continue</span>
+    <span class="n">depto_str</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">depto</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">kw</span> <span class="ow">in</span> <span class="n">depto_str</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="k">for</span> <span class="n">kw</span> <span class="ow">in</span> <span class="n">KEYWORDS_EXCLUIR</span><span class="p">):</span>
+        <span class="k">continue</span>
+    <span class="k">for</span> <span class="n">año</span><span class="p">,</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">años_columnas</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="n">valor</span> <span class="o">=</span> <span class="n">df_raw</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="n">col</span><span class="p">]</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">datos</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+                <span class="s1">&#39;Departamento_raw&#39;</span><span class="p">:</span> <span class="n">depto_str</span><span class="p">,</span>
+                <span class="s1">&#39;Año&#39;</span><span class="p">:</span> <span class="n">año</span><span class="p">,</span>
+                <span class="s1">&#39;IPM_Incidencia&#39;</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">valor</span><span class="p">),</span>
+            <span class="p">})</span>
+        <span class="k">except</span> <span class="p">(</span><span class="ne">ValueError</span><span class="p">,</span> <span class="ne">TypeError</span><span class="p">):</span>
+            <span class="k">pass</span>
+
+<span class="n">df_ipm</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">datos</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Filas extraídas:      </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df_ipm</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos únicos: </span><span class="si">{</span><span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Departamento_raw&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Años:                 </span><span class="si">{</span><span class="nb">sorted</span><span class="p">(</span><span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">())</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_ipm</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Filas extraídas:      165
+Departamentos únicos: 33
+Años:                 [np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Departamento_raw</th>
+      <th>Año</th>
+      <th>IPM_Incidencia</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Antioquia</td>
+      <td>2020</td>
+      <td>14.9</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Antioquia</td>
+      <td>2021</td>
+      <td>14.3</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Antioquia</td>
+      <td>2022</td>
+      <td>10.7</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Antioquia</td>
+      <td>2023</td>
+      <td>9.5</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="asignar-codigo-dane">
+<h2>7. Asignar código DANE<a class="headerlink" href="#asignar-codigo-dane" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Depto_norm&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Departamento_raw&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">normalizar</span><span class="p">)</span>
+<span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Depto_norm&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">DEPT_NOMBRE_A_COD</span><span class="p">)</span>
+
+<span class="c1"># Corrección explícita para Norte de Santander</span>
+<span class="n">df_ipm</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
+    <span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Departamento_raw&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">contains</span><span class="p">(</span><span class="s1">&#39;Norte&#39;</span><span class="p">,</span> <span class="n">case</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">na</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+    <span class="s1">&#39;cod_dane&#39;</span>
+<span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;54&#39;</span>
+
+<span class="c1"># Soltar filas que no resolvieron a ningún departamento</span>
+<span class="n">n_sin</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="k">if</span> <span class="n">n_sin</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Filas descartadas sin código DANE (</span><span class="si">{</span><span class="n">n_sin</span><span class="si">}</span><span class="s2">):&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">df_ipm</span><span class="p">[</span><span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()][[</span><span class="s1">&#39;Departamento_raw&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">()</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+    <span class="n">df_ipm</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="p">[</span><span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Con código DANE: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df_ipm</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos únicos: </span><span class="si">{</span><span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Con código DANE: 165
+Departamentos únicos: 33
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="dataset-final">
+<h2>8. Dataset final<a class="headerlink" href="#dataset-final" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">n_dup</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="k">if</span> <span class="n">n_dup</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Duplicados a eliminar: </span><span class="si">{</span><span class="n">n_dup</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">df_ipm</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">],</span> <span class="n">keep</span><span class="o">=</span><span class="s1">&#39;first&#39;</span><span class="p">)</span>
+
+<span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">DEPT_COD_A_NOMBRE</span><span class="p">)</span>
+
+<span class="n">df_ipm_final</span> <span class="o">=</span> <span class="n">df_ipm</span><span class="p">[[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Departamento&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">,</span> <span class="s1">&#39;IPM_Incidencia&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Dataset final: </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos: </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_ipm_final</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Dataset final: (165, 4)
+Departamentos: 33
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>cod_dane</th>
+      <th>Departamento</th>
+      <th>Año</th>
+      <th>IPM_Incidencia</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2020</td>
+      <td>14.9</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2021</td>
+      <td>14.3</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2022</td>
+      <td>10.7</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2023</td>
+      <td>9.5</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="validacion-final">
+<h2>9. Validación final<a class="headerlink" href="#validacion-final" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=== VALIDACIÓN FINAL ===</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Filas totales:        </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df_ipm_final</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos únicos: </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Años:                 </span><span class="si">{</span><span class="nb">sorted</span><span class="p">(</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">())</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Duplicados:           </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span><span class="s1">&#39;Año&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;cod_dane nulos:       </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamento nulos:   </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;IPM_Incidencia nulos: </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;IPM_Incidencia&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Rango IPM por año:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">año</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()):</span>
+    <span class="n">sub</span> <span class="o">=</span> <span class="n">df_ipm_final</span><span class="p">[</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">año</span><span class="p">]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">año</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">sub</span><span class="p">[</span><span class="s1">&#39;IPM_Incidencia&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">% – &quot;</span>
+          <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sub</span><span class="p">[</span><span class="s1">&#39;IPM_Incidencia&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">%  (</span><span class="si">{</span><span class="n">sub</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2"> dptos)&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Spot check:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">cod</span><span class="p">,</span> <span class="n">nombre_esp</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">&quot;05&quot;</span><span class="p">,</span><span class="s2">&quot;Antioquia&quot;</span><span class="p">),(</span><span class="s2">&quot;11&quot;</span><span class="p">,</span><span class="s2">&quot;Bogotá, D.C.&quot;</span><span class="p">),</span>
+                         <span class="p">(</span><span class="s2">&quot;54&quot;</span><span class="p">,</span><span class="s2">&quot;Norte de Santander&quot;</span><span class="p">),(</span><span class="s2">&quot;76&quot;</span><span class="p">,</span><span class="s2">&quot;Valle del Cauca&quot;</span><span class="p">)]:</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="n">df_ipm_final</span><span class="p">[(</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">cod</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">df_ipm_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2020</span><span class="p">)]</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">rows</span><span class="p">):</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">rows</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">ok</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">nombre_esp</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">cod</span><span class="si">}</span><span class="s2"> — </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2"> | IPM 2020=</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;IPM_Incidencia&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">%  &quot;</span>
+              <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39;OK&#39;</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">ok</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">&#39;ERROR&#39;</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">cod</span><span class="si">}</span><span class="s2"> — no encontrado&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== VALIDACIÓN FINAL ===
+
+Filas totales:        165
+Departamentos únicos: 33
+Años:                 [np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]
+Duplicados:           0
+cod_dane nulos:       0
+Departamento nulos:   0
+IPM_Incidencia nulos: 0
+
+Rango IPM por año:
+  2020: 7.5% – 75.6%  (33 dptos)
+  2021: 5.7% – 64.8%  (33 dptos)
+  2022: 3.8% – 75.4%  (33 dptos)
+  2023: 3.6% – 65.4%  (33 dptos)
+  2024: 5.4% – 70.2%  (33 dptos)
+
+Spot check:
+  05 — Antioquia | IPM 2020=14.9%  OK
+  11 — Bogotá, D.C. | IPM 2020=7.5%  OK
+  54 — Norte de Santander | IPM 2020=26.1%  OK
+  76 — Valle del Cauca | IPM 2020=11.1%  OK
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="guardar-archivo-procesado">
+<h2>10. Guardar archivo procesado<a class="headerlink" href="#guardar-archivo-procesado" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_ipm_final</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">RUTA_PROCESSED</span> <span class="o">/</span> <span class="s2">&quot;ipm_departamental_2020_2024.csv&quot;</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Archivo guardado en: </span><span class="si">{</span><span class="n">RUTA_PROCESSED</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  ipm_departamental_2020_2024.csv: &quot;</span>
+      <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df_ipm_final</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> filas, </span><span class="si">{</span><span class="n">df_ipm_final</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> cols&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Columnas y tipos:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_ipm_final</span><span class="o">.</span><span class="n">dtypes</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Archivo guardado en: C:\Users\johan\OneDrive - Universidad del Norte\Escritorio\proyecto universidad\Cac Actualizado\datos listos\processed
+  ipm_departamental_2020_2024.csv: 165 filas, 4 cols
+
+Columnas y tipos:
+cod_dane           object
+Departamento       object
+Año                 int64
+IPM_Incidencia    float64
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+                <footer class="bd-footer-article">
+                  
+<div class="footer-article-items footer-article__inner">
+  
+    <div class="footer-article-item"><!-- Previous / next buttons -->
+<div class="prev-next-area">
+</div></div>
+  
+</div>
+
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estructura-del-archivo-fuente">Estructura del archivo fuente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuracion">1. Configuración</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diccionarios-de-departamentos">2. Diccionarios de departamentos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funcion-de-normalizacion">3. Función de normalización</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargar-el-archivo-crudo">4. Cargar el archivo crudo</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#detectar-columnas-de-anos-dinamicamente">5. Detectar columnas de años dinámicamente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#extraer-datos-de-ipm-por-departamento-ano">6. Extraer datos de IPM por departamento-año</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#asignar-codigo-dane">7. Asignar código DANE</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-final">8. Dataset final</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-final">9. Validación final</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#guardar-archivo-procesado">10. Guardar archivo procesado</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Joan Díaz
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  <p class="copyright">
+    
+      © Copyright 2022.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=e353d410970836974a52"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

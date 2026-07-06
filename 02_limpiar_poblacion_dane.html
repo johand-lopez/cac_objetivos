@@ -1,0 +1,1515 @@
+
+
+<!DOCTYPE html>
+
+
+<html lang="en" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+    <title>Fase 3: Limpieza y estructuración de población DANE (2020–2024) &#8212; Estudio ERC Colombia 2020-2024</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=e353d410970836974a52" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=e353d410970836974a52" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" href="_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=e353d410970836974a52" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52" />
+
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/clipboard.min.js"></script>
+    <script src="_static/copybutton.js"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
+const thebe_selector = ".thebe,.cell"
+const thebe_selector_input = "pre"
+const thebe_selector_output = ".output, .cell_output"
+</script>
+    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '02_limpiar_poblacion_dane';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__primary"
+          id="__primary"/>
+  <label class="overlay overlay-primary" for="__primary"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          name="__secondary"
+          id="__secondary"/>
+  <label class="overlay overlay-secondary" for="__secondary"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+  
+    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
+    </nav>
+  
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="Logo image"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="Logo image"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Estudio Espacio-Temporal de la Enfermedad Renal Crónica en Colombia 2020–2024
+                </a>
+            </li>
+        </ul>
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="07_descriptivo_OE1_estatico_completo.html">Análisis descriptivo de la distribución geográfica y la tendencia temporal de la enfermedad renal crónica en Colombia, 2020-2024 (OE1)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_gestion_riesgo_OE2_estatico_v2.html">Indicadores de gestión del riesgo clínico de la ERC en Colombia, 2020-2024 (OE2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_variables_contextuales_OE3_estatico.html">Variables contextuales externas y su relación ecológica con la ERC (OE3)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_concordancia_espacial_fase11_estatico.html">Fase 11 — Concordancia Espacial y Autocorrelación: Outcomes ERC vs. Covariables</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</label></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/edit/master/docs/02_limpiar_poblacion_dane.ipynb" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2F02_limpiar_poblacion_dane.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/02_limpiar_poblacion_dane.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+<script>
+document.write(`
+  <button class="theme-switch-button btn btn-sm btn-outline-primary navbar-btn rounded-circle" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch" data-mode="light"><i class="fa-solid fa-sun"></i></span>
+    <span class="theme-switch" data-mode="dark"><i class="fa-solid fa-moon"></i></span>
+    <span class="theme-switch" data-mode="auto"><i class="fa-solid fa-circle-half-stroke"></i></span>
+  </button>
+`);
+</script>
+
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </button>
+`);
+</script>
+<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</label>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Fase 3: Limpieza y estructuración de población DANE (2020–2024)</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#archivos-de-entrada">Archivos de entrada</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#archivos-de-salida-data-processed">Archivos de salida (<code class="docutils literal notranslate"><span class="pre">data/processed/</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#variables-producidas">Variables producidas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#notas-de-implementacion">Notas de implementación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuracion">1. Configuración</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#librerias">2. Librerías</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diccionario-de-departamentos">3. Diccionario de departamentos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-y-exploracion-inicial">4. Carga y exploración inicial</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#renombrar-columnas-de-identificacion">5. Renombrar columnas de identificación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#filtrar-anos-20202024-y-area-total">6. Filtrar: años 2020–2024 y área Total</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estandarizar-cod-dane-a-6-digitos">7. Estandarizar <code class="docutils literal notranslate"><span class="pre">cod_dane</span></code> a 6 dígitos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-estructural-de-cod-dane">8. Validación estructural de <code class="docutils literal notranslate"><span class="pre">cod_dane</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#poblacion-total">9. Población total</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#porcentaje-de-sexo">10. Porcentaje de sexo</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#grupos-etarios">11. Grupos etarios</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#porcentaje-de-poblacion-urbana">12. Porcentaje de población urbana</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-municipal-final">13. Dataset municipal final</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-del-dataset-municipal">14. Validación del dataset municipal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#agregacion-departamental">15. Agregación departamental</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-del-dataset-departamental">16. Validación del dataset departamental</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#guardar-archivos-procesados">17. Guardar archivos procesados</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-columnas-y-tipos">18. Resumen de columnas y tipos</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article" role="main">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="fase-3-limpieza-y-estructuracion-de-poblacion-dane-20202024">
+<h1>Fase 3: Limpieza y estructuración de población DANE (2020–2024)<a class="headerlink" href="#fase-3-limpieza-y-estructuracion-de-poblacion-dane-20202024" title="Permalink to this heading">#</a></h1>
+<p><strong>Objetivo:</strong> Procesar las proyecciones de población del DANE para obtener
+variables demográficas municipales y departamentales requeridas en el estudio.</p>
+<section id="archivos-de-entrada">
+<h2>Archivos de entrada<a class="headerlink" href="#archivos-de-entrada" title="Permalink to this heading">#</a></h2>
+<table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Archivo</p></th>
+<th class="head"><p>Contenido</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">PPED-AreaSexoEdadMun-2018-2042_VP.xlsx</span></code></p></td>
+<td><p>Proyecciones municipales por área, sexo y edad simple</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="archivos-de-salida-data-processed">
+<h2>Archivos de salida (<code class="docutils literal notranslate"><span class="pre">data/processed/</span></code>)<a class="headerlink" href="#archivos-de-salida-data-processed" title="Permalink to this heading">#</a></h2>
+<table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Archivo</p></th>
+<th class="head"><p>Nivel</p></th>
+<th class="head"><p>Descripción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">poblacion_municipal_2020_2024.csv</span></code></p></td>
+<td><p>Municipio</p></td>
+<td><p>Demografía por municipio-año</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">poblacion_departamental_2020_2024.csv</span></code></p></td>
+<td><p>Departamento</p></td>
+<td><p>Demografía agregada por departamento-año</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="variables-producidas">
+<h2>Variables producidas<a class="headerlink" href="#variables-producidas" title="Permalink to this heading">#</a></h2>
+<ul class="simple">
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">Poblacion_Total</span></code></strong>: población total municipal o departamental.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">Pct_Urbano</span></code></strong>: porcentaje de población en cabecera municipal.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">Pct_Hombres</span></code> / <code class="docutils literal notranslate"><span class="pre">Pct_Mujeres</span></code></strong>: composición por sexo.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">Pct_0_14</span></code>, <code class="docutils literal notranslate"><span class="pre">Pct_15_44</span></code>, <code class="docutils literal notranslate"><span class="pre">Pct_45_64</span></code>, <code class="docutils literal notranslate"><span class="pre">Pct_65_plus</span></code></strong>: grupos etarios estándar.</p></li>
+</ul>
+</section>
+<section id="notas-de-implementacion">
+<h2>Notas de implementación<a class="headerlink" href="#notas-de-implementacion" title="Permalink to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Se filtra <code class="docutils literal notranslate"><span class="pre">Area</span> <span class="pre">==</span> <span class="pre">'Total'</span></code> para obtener la población completa de cada municipio
+(cabecera + centros poblados + rural disperso).</p></li>
+<li><p>Municipios con <code class="docutils literal notranslate"><span class="pre">Poblacion_Total</span> <span class="pre">==</span> <span class="pre">0</span></code> se tratan como <code class="docutils literal notranslate"><span class="pre">NaN</span></code>: el DANE no reporta
+proyecciones válidas para ellos (Nuevo Belén de Bajirá y Mapiripana (ANM)).</p></li>
+<li><p><strong>Bogotá</strong> se estandariza a <code class="docutils literal notranslate"><span class="pre">cod_dane</span> <span class="pre">=</span> <span class="pre">'110001'</span></code> para consistencia con el
+resto del proyecto (la fuente DANE emite <code class="docutils literal notranslate"><span class="pre">011001</span></code> desde el código DIVIPOLA <code class="docutils literal notranslate"><span class="pre">11001</span></code>).</p></li>
+<li><p>La agregación departamental suma las poblaciones absolutas y recalcula los
+porcentajes a partir de esos totales (no promedia los porcentajes municipales).</p></li>
+</ul>
+</section>
+<section id="configuracion">
+<h2>1. Configuración<a class="headerlink" href="#configuracion" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">pathlib</span> <span class="kn">import</span> <span class="n">Path</span>
+
+<span class="c1"># Nueva Ruta Base Principal adaptada a tus datos crudos</span>
+<span class="n">RUTA_DATOS</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span>
+    <span class="s2">&quot;C:/Users/johan/OneDrive - Universidad del Norte&quot;</span>
+    <span class="s2">&quot;/Escritorio/proyecto universidad&quot;</span>
+    <span class="s2">&quot;/Cac Actualizado/datos crudos&quot;</span>
+<span class="p">)</span>
+
+<span class="c1"># Ruta donde dejas tus datos procesados finales en el computador</span>
+<span class="n">RUTA_PROCESSED</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span>
+    <span class="s2">&quot;C:/Users/johan/OneDrive - Universidad del Norte&quot;</span>
+    <span class="s2">&quot;/Escritorio/proyecto universidad&quot;</span>
+    <span class="s2">&quot;/Cac Actualizado/datos listos/processed&quot;</span>
+<span class="p">)</span>
+<span class="n">RUTA_PROCESSED</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># El archivo de población se mantiene buscando dentro de la nueva RUTA_DATOS (datos crudos)</span>
+<span class="n">RUTA_POB</span> <span class="o">=</span> <span class="n">RUTA_DATOS</span> <span class="o">/</span> <span class="s2">&quot;PPED-AreaSexoEdadMun-2018-2042_VP.xlsx&quot;</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="librerias">
+<h2>2. Librerías<a class="headerlink" href="#librerias" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">re</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="diccionario-de-departamentos">
+<h2>3. Diccionario de departamentos<a class="headerlink" href="#diccionario-de-departamentos" title="Permalink to this heading">#</a></h2>
+<p>Se reutiliza el mismo diccionario canónico del proyecto para agregar la columna
+<code class="docutils literal notranslate"><span class="pre">Departamento</span></code> a partir del código de 2 dígitos.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">DEPT_COD_A_NOMBRE</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;91&quot;</span><span class="p">:</span> <span class="s2">&quot;Amazonas&quot;</span><span class="p">,</span>           <span class="s2">&quot;05&quot;</span><span class="p">:</span> <span class="s2">&quot;Antioquia&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;81&quot;</span><span class="p">:</span> <span class="s2">&quot;Arauca&quot;</span><span class="p">,</span>             <span class="s2">&quot;08&quot;</span><span class="p">:</span> <span class="s2">&quot;Atlántico&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;11&quot;</span><span class="p">:</span> <span class="s2">&quot;Bogotá, D.C.&quot;</span><span class="p">,</span>       <span class="s2">&quot;13&quot;</span><span class="p">:</span> <span class="s2">&quot;Bolívar&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;15&quot;</span><span class="p">:</span> <span class="s2">&quot;Boyacá&quot;</span><span class="p">,</span>             <span class="s2">&quot;17&quot;</span><span class="p">:</span> <span class="s2">&quot;Caldas&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;18&quot;</span><span class="p">:</span> <span class="s2">&quot;Caquetá&quot;</span><span class="p">,</span>            <span class="s2">&quot;85&quot;</span><span class="p">:</span> <span class="s2">&quot;Casanare&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;19&quot;</span><span class="p">:</span> <span class="s2">&quot;Cauca&quot;</span><span class="p">,</span>              <span class="s2">&quot;20&quot;</span><span class="p">:</span> <span class="s2">&quot;Cesar&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;27&quot;</span><span class="p">:</span> <span class="s2">&quot;Chocó&quot;</span><span class="p">,</span>              <span class="s2">&quot;23&quot;</span><span class="p">:</span> <span class="s2">&quot;Córdoba&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;25&quot;</span><span class="p">:</span> <span class="s2">&quot;Cundinamarca&quot;</span><span class="p">,</span>       <span class="s2">&quot;94&quot;</span><span class="p">:</span> <span class="s2">&quot;Guainía&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;95&quot;</span><span class="p">:</span> <span class="s2">&quot;Guaviare&quot;</span><span class="p">,</span>           <span class="s2">&quot;41&quot;</span><span class="p">:</span> <span class="s2">&quot;Huila&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;44&quot;</span><span class="p">:</span> <span class="s2">&quot;La Guajira&quot;</span><span class="p">,</span>         <span class="s2">&quot;47&quot;</span><span class="p">:</span> <span class="s2">&quot;Magdalena&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;50&quot;</span><span class="p">:</span> <span class="s2">&quot;Meta&quot;</span><span class="p">,</span>               <span class="s2">&quot;52&quot;</span><span class="p">:</span> <span class="s2">&quot;Nariño&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;54&quot;</span><span class="p">:</span> <span class="s2">&quot;Norte de Santander&quot;</span><span class="p">,</span> <span class="s2">&quot;86&quot;</span><span class="p">:</span> <span class="s2">&quot;Putumayo&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;63&quot;</span><span class="p">:</span> <span class="s2">&quot;Quindío&quot;</span><span class="p">,</span>            <span class="s2">&quot;66&quot;</span><span class="p">:</span> <span class="s2">&quot;Risaralda&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;88&quot;</span><span class="p">:</span> <span class="s2">&quot;San Andrés&quot;</span><span class="p">,</span>         <span class="s2">&quot;68&quot;</span><span class="p">:</span> <span class="s2">&quot;Santander&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;70&quot;</span><span class="p">:</span> <span class="s2">&quot;Sucre&quot;</span><span class="p">,</span>              <span class="s2">&quot;73&quot;</span><span class="p">:</span> <span class="s2">&quot;Tolima&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;76&quot;</span><span class="p">:</span> <span class="s2">&quot;Valle del Cauca&quot;</span><span class="p">,</span>    <span class="s2">&quot;97&quot;</span><span class="p">:</span> <span class="s2">&quot;Vaupés&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;99&quot;</span><span class="p">:</span> <span class="s2">&quot;Vichada&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="carga-y-exploracion-inicial">
+<h2>4. Carga y exploración inicial<a class="headerlink" href="#carga-y-exploracion-inicial" title="Permalink to this heading">#</a></h2>
+<p>El archivo tiene 8 filas de encabezado institucional antes de los datos (<code class="docutils literal notranslate"><span class="pre">skiprows=8</span></code>).
+Las primeras 6 columnas son identificadores geográfico-temporales; las restantes son
+edades simples (Total, Hombres, Mujeres) de 0 a 100+ años.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_raw</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span>
+    <span class="n">RUTA_POB</span><span class="p">,</span>
+    <span class="n">sheet_name</span><span class="o">=</span><span class="s2">&quot;PobMunicipalxÁreaSexoEdad&quot;</span><span class="p">,</span>
+    <span class="n">skiprows</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span>
+    <span class="n">header</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Dimensiones brutas: </span><span class="si">{</span><span class="n">df_raw</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Primeras columnas: </span><span class="si">{</span><span class="n">df_raw</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">()[:</span><span class="mi">10</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Dimensiones brutas: (84233, 312)
+Primeras columnas: [&#39;Unnamed: 0&#39;, &#39;Unnamed: 1&#39;, &#39;Unnamed: 2&#39;, &#39;Unnamed: 3&#39;, &#39;Unnamed: 4&#39;, &#39;Unnamed: 5&#39;, &#39;Total&#39;, &#39;Hombres&#39;, &#39;Mujeres&#39;, &#39;Hombres 0 años&#39;]
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="renombrar-columnas-de-identificacion">
+<h2>5. Renombrar columnas de identificación<a class="headerlink" href="#renombrar-columnas-de-identificacion" title="Permalink to this heading">#</a></h2>
+<p>Las primeras 6 columnas vienen sin nombre legible en la fuente.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_raw</span> <span class="o">=</span> <span class="n">df_raw</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span>
+    <span class="s1">&#39;Unnamed: 0&#39;</span><span class="p">:</span> <span class="s1">&#39;DP&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Unnamed: 1&#39;</span><span class="p">:</span> <span class="s1">&#39;Departamento_nombre&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Unnamed: 2&#39;</span><span class="p">:</span> <span class="s1">&#39;MPIO&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Unnamed: 3&#39;</span><span class="p">:</span> <span class="s1">&#39;Municipio&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Unnamed: 4&#39;</span><span class="p">:</span> <span class="s1">&#39;Año&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Unnamed: 5&#39;</span><span class="p">:</span> <span class="s1">&#39;Area&#39;</span><span class="p">,</span>
+<span class="p">})</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Columnas renombradas:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_raw</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">()[:</span><span class="mi">10</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Áreas disponibles: </span><span class="si">{</span><span class="n">df_raw</span><span class="p">[</span><span class="s1">&#39;Area&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span><span class="o">.</span><span class="n">unique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Rango de años: </span><span class="si">{</span><span class="n">df_raw</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span><span class="o">.</span><span class="n">unique</span><span class="p">()[[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mi">1</span><span class="p">]]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Columnas renombradas:
+[&#39;DP&#39;, &#39;Departamento_nombre&#39;, &#39;MPIO&#39;, &#39;Municipio&#39;, &#39;Año&#39;, &#39;Area&#39;, &#39;Total&#39;, &#39;Hombres&#39;, &#39;Mujeres&#39;, &#39;Hombres 0 años&#39;]
+
+Áreas disponibles: [&#39;Cabecera Municipal&#39; &#39;Centros Poblados y Rural Disperso&#39; &#39;Total&#39;]
+Rango de años: [2018. 2042.]
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="filtrar-anos-20202024-y-area-total">
+<h2>6. Filtrar: años 2020–2024 y área Total<a class="headerlink" href="#filtrar-anos-20202024-y-area-total" title="Permalink to this heading">#</a></h2>
+<p>Se selecciona <code class="docutils literal notranslate"><span class="pre">Area</span> <span class="pre">==</span> <span class="pre">'Total'</span></code> para obtener la población completa del municipio
+(suma de cabecera + centros poblados + rural disperso).</p>
+<p>El filtro de urbano se realiza por separado en la sección 9, filtrando
+<code class="docutils literal notranslate"><span class="pre">Area</span> <span class="pre">==</span> <span class="pre">'Cabecera</span> <span class="pre">Municipal'</span></code> del mismo archivo.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_total</span> <span class="o">=</span> <span class="n">df_raw</span><span class="p">[</span>
+    <span class="p">(</span><span class="n">df_raw</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">between</span><span class="p">(</span><span class="mi">2020</span><span class="p">,</span> <span class="mi">2024</span><span class="p">))</span>
+    <span class="o">&amp;</span> <span class="p">(</span><span class="n">df_raw</span><span class="p">[</span><span class="s1">&#39;Area&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;Total&#39;</span><span class="p">)</span>
+<span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Dimensiones filtradas: </span><span class="si">{</span><span class="n">df_total</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Años disponibles: </span><span class="si">{</span><span class="nb">sorted</span><span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">())</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Municipios únicos: </span><span class="si">{</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;MPIO&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Dimensiones filtradas: (5615, 312)
+Años disponibles: [np.float64(2020.0), np.float64(2021.0), np.float64(2022.0), np.float64(2023.0), np.float64(2024.0)]
+Municipios únicos: 1123
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="estandarizar-cod-dane-a-6-digitos">
+<h2>7. Estandarizar <code class="docutils literal notranslate"><span class="pre">cod_dane</span></code> a 6 dígitos<a class="headerlink" href="#estandarizar-cod-dane-a-6-digitos" title="Permalink to this heading">#</a></h2>
+<p>El campo <code class="docutils literal notranslate"><span class="pre">MPIO</span></code> es un flotante (e.g. <code class="docutils literal notranslate"><span class="pre">5001.0</span></code>). Se convierte a entero y
+se rellena con ceros a 6 dígitos.</p>
+<p><strong>Corrección de Bogotá:</strong> el DIVIPOLA del DANE produce <code class="docutils literal notranslate"><span class="pre">011001</span></code> desde <code class="docutils literal notranslate"><span class="pre">11001</span></code>,
+pero el proyecto estandariza en <code class="docutils literal notranslate"><span class="pre">110001</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;MPIO&#39;</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="c1"># Corrección Bogotá</span>
+<span class="n">df_total</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;011001&#39;</span><span class="p">,</span> <span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;110001&#39;</span>
+
+<span class="c1"># Código de departamento (2 dígitos)</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+    <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">))</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">5</span><span class="p">)[:</span><span class="mi">2</span><span class="p">]</span>
+<span class="p">)</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">DEPT_COD_A_NOMBRE</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Verificación de municipios clave:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">cod</span><span class="p">,</span> <span class="n">dep_esp</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">&quot;005001&quot;</span><span class="p">,</span> <span class="s2">&quot;05&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;110001&quot;</span><span class="p">,</span> <span class="s2">&quot;11&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;076001&quot;</span><span class="p">,</span> <span class="s2">&quot;76&quot;</span><span class="p">)]:</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">cod</span><span class="p">]</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">rows</span><span class="p">):</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">rows</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">ok</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">dep_esp</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">cod</span><span class="si">}</span><span class="s2"> — </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;Municipio&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2"> | dep=</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">)  </span><span class="si">{</span><span class="s1">&#39;OK&#39;</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">ok</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">&#39;ERROR&#39;</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">cod_dane nulos: </span><span class="si">{</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamento nulos: </span><span class="si">{</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos únicos: </span><span class="si">{</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Verificación de municipios clave:
+  005001 — Medellín | dep=05 (Antioquia)  OK
+  110001 — Bogotá, D.C. | dep=11 (Bogotá, D.C.)  OK
+  076001 — Cali | dep=76 (Valle del Cauca)  OK
+
+cod_dane nulos: 0
+Departamento nulos: 0
+Departamentos únicos: 33
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="validacion-estructural-de-cod-dane">
+<h2>8. Validación estructural de <code class="docutils literal notranslate"><span class="pre">cod_dane</span></code><a class="headerlink" href="#validacion-estructural-de-cod-dane" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Longitudes de cod_dane:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">len</span><span class="p">()</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Duplicados (municipio-año): </span><span class="si">{</span><span class="n">df_total</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Año&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Municipios por año:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">año</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()):</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">año</span><span class="p">][</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">año</span><span class="p">)</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Longitudes de cod_dane:
+cod_dane
+6    5615
+
+Duplicados (municipio-año): 0
+
+Municipios por año:
+  2020: 1123
+  2021: 1123
+  2022: 1123
+  2023: 1123
+  2024: 1123
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="poblacion-total">
+<h2>9. Población total<a class="headerlink" href="#poblacion-total" title="Permalink to this heading">#</a></h2>
+<p>Se reemplaza <code class="docutils literal notranslate"><span class="pre">0</span></code> por <code class="docutils literal notranslate"><span class="pre">NaN</span></code>: el DANE no reporta proyecciones para municipios sin
+datos — en la práctica corresponden a Nuevo Belén de Bajirá (027493) y
+Mapiripana (ANM) (094663), que tienen disputas administrativas o límites
+incompletos en el periodo analizado. Se documentan explícitamente.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Total&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+
+<span class="c1"># Municipios sin proyección</span>
+<span class="n">sin_pob</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()][[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Municipio&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Municipios sin proyección de población: </span><span class="si">{</span><span class="n">sin_pob</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sin_pob</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Municipios sin proyección de población: 2
+cod_dane             Municipio    Año
+  027493 Nuevo Belén de Bajirá 2020.0
+  094663      Mapiripana (ANM) 2020.0
+  027493 Nuevo Belén de Bajirá 2021.0
+  094663      Mapiripana (ANM) 2021.0
+  027493 Nuevo Belén de Bajirá 2022.0
+  094663      Mapiripana (ANM) 2022.0
+  027493 Nuevo Belén de Bajirá 2023.0
+  094663      Mapiripana (ANM) 2023.0
+  094663      Mapiripana (ANM) 2024.0
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="porcentaje-de-sexo">
+<h2>10. Porcentaje de sexo<a class="headerlink" href="#porcentaje-de-sexo" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Hombres&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Hombres&#39;</span><span class="p">]</span> <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Mujeres&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Mujeres&#39;</span><span class="p">]</span> <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+
+<span class="c1"># Validar suma = 100%</span>
+<span class="n">suma_sexo</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Hombres&#39;</span><span class="p">]</span> <span class="o">+</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Mujeres&#39;</span><span class="p">])</span>
+<span class="n">fuera_rango</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">suma_sexo</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="n">atol</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">suma_sexo</span><span class="o">.</span><span class="n">notna</span><span class="p">())</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Filas donde Pct_Hombres + Pct_Mujeres != 100: </span><span class="si">{</span><span class="n">fuera_rango</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Filas donde Pct_Hombres + Pct_Mujeres != 100: 0
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="grupos-etarios">
+<h2>11. Grupos etarios<a class="headerlink" href="#grupos-etarios" title="Permalink to this heading">#</a></h2>
+<p>Se suman las edades simples en cuatro grupos estándar para estandarización de tasas.
+La detección de columnas de edad usa regex sobre los nombres de columna de la fuente
+(<code class="docutils literal notranslate"><span class="pre">'Total</span> <span class="pre">X</span> <span class="pre">años'</span></code> o <code class="docutils literal notranslate"><span class="pre">'Total</span> <span class="pre">X</span> <span class="pre">año'</span></code>).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Detectar columnas de edad: &#39;Total X años&#39; o &#39;Total X año&#39;</span>
+<span class="n">_RE_EDAD</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;^Total (\d+) a&#39;</span><span class="p">)</span>
+
+<span class="n">cols_por_edad</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">df_total</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="n">_RE_EDAD</span><span class="o">.</span><span class="n">match</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">col</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">m</span><span class="p">:</span>
+        <span class="n">edad</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">edad</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">cols_por_edad</span><span class="p">:</span>
+            <span class="n">cols_por_edad</span><span class="p">[</span><span class="n">edad</span><span class="p">]</span> <span class="o">=</span> <span class="n">col</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Edades detectadas: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">cols_por_edad</span><span class="p">)</span><span class="si">}</span><span class="s2"> (rango </span><span class="si">{</span><span class="nb">min</span><span class="p">(</span><span class="n">cols_por_edad</span><span class="p">)</span><span class="si">}</span><span class="s2"> – </span><span class="si">{</span><span class="nb">max</span><span class="p">(</span><span class="n">cols_por_edad</span><span class="p">)</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+
+
+<span class="k">def</span> <span class="nf">poblar_grupo</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">edad_inicio</span><span class="p">,</span> <span class="n">edad_fin</span><span class="p">):</span>
+    <span class="n">cols</span> <span class="o">=</span> <span class="p">[</span><span class="n">cols_por_edad</span><span class="p">[</span><span class="n">e</span><span class="p">]</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">edad_inicio</span><span class="p">,</span> <span class="n">edad_fin</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="k">if</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">cols_por_edad</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">df</span><span class="p">[</span><span class="n">cols</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+
+
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_0_14&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="n">poblar_grupo</span><span class="p">(</span><span class="n">df_total</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">14</span><span class="p">)</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_15_44&#39;</span><span class="p">]</span>  <span class="o">=</span> <span class="n">poblar_grupo</span><span class="p">(</span><span class="n">df_total</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">44</span><span class="p">)</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_45_64&#39;</span><span class="p">]</span>  <span class="o">=</span> <span class="n">poblar_grupo</span><span class="p">(</span><span class="n">df_total</span><span class="p">,</span> <span class="mi">45</span><span class="p">,</span> <span class="mi">64</span><span class="p">)</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_65_plus&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">poblar_grupo</span><span class="p">(</span><span class="n">df_total</span><span class="p">,</span> <span class="mi">65</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_0_14&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_0_14&#39;</span><span class="p">]</span>   <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_15_44&#39;</span><span class="p">]</span>  <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_15_44&#39;</span><span class="p">]</span>  <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_45_64&#39;</span><span class="p">]</span>  <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_45_64&#39;</span><span class="p">]</span>  <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_65_plus&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_65_plus&#39;</span><span class="p">]</span> <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+
+<span class="c1"># Validar suma ≈ 100%</span>
+<span class="n">suma_edades</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_0_14&#39;</span><span class="p">]</span> <span class="o">+</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_15_44&#39;</span><span class="p">]</span> <span class="o">+</span>
+    <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_45_64&#39;</span><span class="p">]</span> <span class="o">+</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_65_plus&#39;</span><span class="p">]</span>
+<span class="p">)</span>
+<span class="n">fuera_rango</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">suma_edades</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="n">atol</span><span class="o">=</span><span class="mf">0.1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">suma_edades</span><span class="o">.</span><span class="n">notna</span><span class="p">())</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Filas donde suma grupos etarios != 100 (tolerancia 0.1%): </span><span class="si">{</span><span class="n">fuera_rango</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Edades detectadas: 101 (rango 0 – 100)
+Filas donde suma grupos etarios != 100 (tolerancia 0.1%): 0
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="porcentaje-de-poblacion-urbana">
+<h2>12. Porcentaje de población urbana<a class="headerlink" href="#porcentaje-de-poblacion-urbana" title="Permalink to this heading">#</a></h2>
+<p>Se carga el subconjunto <code class="docutils literal notranslate"><span class="pre">Area</span> <span class="pre">==</span> <span class="pre">'Cabecera</span> <span class="pre">Municipal'</span></code> del mismo archivo para
+obtener la población urbana, y se calcula como proporción de la población total.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_urbano</span> <span class="o">=</span> <span class="n">df_raw</span><span class="p">[</span>
+    <span class="p">(</span><span class="n">df_raw</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">between</span><span class="p">(</span><span class="mi">2020</span><span class="p">,</span> <span class="mi">2024</span><span class="p">))</span>
+    <span class="o">&amp;</span> <span class="p">(</span><span class="n">df_raw</span><span class="p">[</span><span class="s1">&#39;Area&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;Cabecera Municipal&#39;</span><span class="p">)</span>
+<span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="n">df_urbano</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_urbano</span><span class="p">[</span><span class="s1">&#39;MPIO&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+<span class="n">df_urbano</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df_urbano</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;011001&#39;</span><span class="p">,</span> <span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;110001&#39;</span>
+<span class="n">df_urbano</span> <span class="o">=</span> <span class="n">df_urbano</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;Total&#39;</span><span class="p">:</span> <span class="s1">&#39;Pob_Urbana&#39;</span><span class="p">})</span>
+
+<span class="n">df_total</span> <span class="o">=</span> <span class="n">df_total</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">df_urbano</span><span class="p">[[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">,</span> <span class="s1">&#39;Pob_Urbana&#39;</span><span class="p">]],</span>
+    <span class="n">on</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">],</span>
+    <span class="n">how</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span>
+    <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">(),</span>
+    <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pob_Urbana&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">/</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">invalido</span> <span class="o">=</span> <span class="p">((</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Porcentajes urbanos inválidos (&lt;0 o &gt;100): </span><span class="si">{</span><span class="n">invalido</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Ejemplos:&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_total</span><span class="p">[[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Municipio&#39;</span><span class="p">,</span> <span class="s1">&#39;Departamento&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">,</span>
+                   <span class="s1">&#39;Pob_Urbana&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Porcentajes urbanos inválidos (&lt;0 o &gt;100): 0
+
+Ejemplos:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>cod_dane</th>
+      <th>Municipio</th>
+      <th>Departamento</th>
+      <th>Año</th>
+      <th>Pob_Urbana</th>
+      <th>Pct_Urbano</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>005001</td>
+      <td>Medellín</td>
+      <td>Antioquia</td>
+      <td>2020.0</td>
+      <td>2441882.0</td>
+      <td>98.069323</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>005002</td>
+      <td>Abejorral</td>
+      <td>Antioquia</td>
+      <td>2020.0</td>
+      <td>8034.0</td>
+      <td>38.480697</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>005004</td>
+      <td>Abriaquí</td>
+      <td>Antioquia</td>
+      <td>2020.0</td>
+      <td>865.0</td>
+      <td>31.081567</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>005021</td>
+      <td>Alejandría</td>
+      <td>Antioquia</td>
+      <td>2020.0</td>
+      <td>2656.0</td>
+      <td>54.515599</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="dataset-municipal-final">
+<h2>13. Dataset municipal final<a class="headerlink" href="#dataset-municipal-final" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+
+<span class="n">COLS_MUN</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Municipio&#39;</span><span class="p">,</span> <span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">,</span> <span class="s1">&#39;Departamento&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Año&#39;</span><span class="p">,</span> <span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Pct_Hombres&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_Mujeres&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Pct_0_14&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_15_44&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_45_64&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_65_plus&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">df_mun_final</span> <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="n">COLS_MUN</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Dataset municipal: </span><span class="si">{</span><span class="n">df_mun_final</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Municipios únicos: </span><span class="si">{</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos únicos: </span><span class="si">{</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Municipios sin población (NaN): </span><span class="si">{</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Ejemplo:&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_mun_final</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Dataset municipal: (5615, 13)
+Municipios únicos: 1123
+Departamentos únicos: 33
+Municipios sin población (NaN): 9
+
+Ejemplo:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>cod_dane</th>
+      <th>Municipio</th>
+      <th>cod_dane_dep</th>
+      <th>Departamento</th>
+      <th>Año</th>
+      <th>Poblacion_Total</th>
+      <th>Pct_Urbano</th>
+      <th>Pct_Hombres</th>
+      <th>Pct_Mujeres</th>
+      <th>Pct_0_14</th>
+      <th>Pct_15_44</th>
+      <th>Pct_45_64</th>
+      <th>Pct_65_plus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>005001</td>
+      <td>Medellín</td>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2020</td>
+      <td>2489955.0</td>
+      <td>98.069323</td>
+      <td>47.159166</td>
+      <td>52.840834</td>
+      <td>18.757287</td>
+      <td>47.782470</td>
+      <td>22.335825</td>
+      <td>11.124418</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>005002</td>
+      <td>Abejorral</td>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2020</td>
+      <td>20878.0</td>
+      <td>38.480697</td>
+      <td>51.556663</td>
+      <td>48.443337</td>
+      <td>23.139190</td>
+      <td>40.444487</td>
+      <td>23.565476</td>
+      <td>12.850848</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>005004</td>
+      <td>Abriaquí</td>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2020</td>
+      <td>2783.0</td>
+      <td>31.081567</td>
+      <td>53.826806</td>
+      <td>46.173194</td>
+      <td>25.152713</td>
+      <td>41.034854</td>
+      <td>20.840819</td>
+      <td>12.971613</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="validacion-del-dataset-municipal">
+<h2>14. Validación del dataset municipal<a class="headerlink" href="#validacion-del-dataset-municipal" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=== VALIDACIÓN MUNICIPAL ===</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Municipios por año:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">año</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()):</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">df_mun_final</span><span class="p">[</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">año</span><span class="p">][</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">año</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Longitudes cod_dane: </span><span class="si">{</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">len</span><span class="p">()</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;cod_dane nulos: </span><span class="si">{</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamento nulos: </span><span class="si">{</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Validación de porcentajes (filas con población válida):&quot;</span><span class="p">)</span>
+<span class="n">sub</span> <span class="o">=</span> <span class="n">df_mun_final</span><span class="p">[</span><span class="n">df_mun_final</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()]</span>
+<span class="k">for</span> <span class="n">nombre</span><span class="p">,</span> <span class="n">col_a</span><span class="p">,</span> <span class="n">col_b</span><span class="p">,</span> <span class="n">tol</span> <span class="ow">in</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s2">&quot;Sexo (H+M=100)&quot;</span><span class="p">,</span>    <span class="s1">&#39;Pct_Hombres&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_Mujeres&#39;</span><span class="p">,</span>  <span class="mf">0.01</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Urbano (0–100)&quot;</span><span class="p">,</span>    <span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">,</span>  <span class="kc">None</span><span class="p">,</span>            <span class="kc">None</span><span class="p">),</span>
+<span class="p">]:</span>
+    <span class="k">if</span> <span class="n">col_b</span><span class="p">:</span>
+        <span class="n">mal</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">sub</span><span class="p">[</span><span class="n">col_a</span><span class="p">]</span> <span class="o">+</span> <span class="n">sub</span><span class="p">[</span><span class="n">col_b</span><span class="p">],</span> <span class="mi">100</span><span class="p">,</span> <span class="n">atol</span><span class="o">=</span><span class="n">tol</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">mal</span><span class="si">}</span><span class="s2"> filas fuera de rango&quot;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">mal</span> <span class="o">=</span> <span class="p">((</span><span class="n">sub</span><span class="p">[</span><span class="n">col_a</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">sub</span><span class="p">[</span><span class="n">col_a</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">mal</span><span class="si">}</span><span class="s2"> fuera de rango&quot;</span><span class="p">)</span>
+
+<span class="n">suma_e</span> <span class="o">=</span> <span class="n">sub</span><span class="p">[</span><span class="s1">&#39;Pct_0_14&#39;</span><span class="p">]</span> <span class="o">+</span> <span class="n">sub</span><span class="p">[</span><span class="s1">&#39;Pct_15_44&#39;</span><span class="p">]</span> <span class="o">+</span> <span class="n">sub</span><span class="p">[</span><span class="s1">&#39;Pct_45_64&#39;</span><span class="p">]</span> <span class="o">+</span> <span class="n">sub</span><span class="p">[</span><span class="s1">&#39;Pct_65_plus&#39;</span><span class="p">]</span>
+<span class="n">mal_e</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">suma_e</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="n">atol</span><span class="o">=</span><span class="mf">0.1</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  Grupos etarios (suma=100): </span><span class="si">{</span><span class="n">mal_e</span><span class="si">}</span><span class="s2"> filas fuera de rango&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== VALIDACIÓN MUNICIPAL ===
+
+Municipios por año:
+  2020: 1123
+  2021: 1123
+  2022: 1123
+  2023: 1123
+  2024: 1123
+
+Longitudes cod_dane: {6: 5615}
+cod_dane nulos: 0
+Departamento nulos: 0
+
+Validación de porcentajes (filas con población válida):
+  Sexo (H+M=100): 0 filas fuera de rango
+  Urbano (0–100): 0 fuera de rango
+  Grupos etarios (suma=100): 0 filas fuera de rango
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="agregacion-departamental">
+<h2>15. Agregación departamental<a class="headerlink" href="#agregacion-departamental" title="Permalink to this heading">#</a></h2>
+<p>Los porcentajes departamentales se calculan a partir de las <strong>sumas de poblaciones
+absolutas</strong>, no del promedio de los porcentajes municipales. Esto es correcto porque
+los municipios tienen tamaños muy diferentes.</p>
+<p>Los 9 municipios sin proyección (NaN) contribuyen con 0 al total departamental para
+ese año y se documentan como limitación.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Columnas absolutas necesarias para agregar</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Hombres_abs&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Hombres&#39;</span><span class="p">]</span>
+<span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Mujeres_abs&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="n">df_total</span><span class="p">[</span><span class="s1">&#39;Mujeres&#39;</span><span class="p">]</span>
+
+<span class="n">abs_cols</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Pob_0_14&#39;</span><span class="p">,</span> <span class="s1">&#39;Pob_15_44&#39;</span><span class="p">,</span> <span class="s1">&#39;Pob_45_64&#39;</span><span class="p">,</span> <span class="s1">&#39;Pob_65_plus&#39;</span><span class="p">,</span>
+            <span class="s1">&#39;Hombres_abs&#39;</span><span class="p">,</span> <span class="s1">&#39;Mujeres_abs&#39;</span><span class="p">,</span> <span class="s1">&#39;Pob_Urbana&#39;</span><span class="p">,</span> <span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span>
+
+<span class="n">df_dep_agg</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_total</span>
+    <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)[</span><span class="n">abs_cols</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">min_count</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>          <span class="c1"># NaN si todos los valores del grupo son NaN</span>
+<span class="p">)</span>
+
+<span class="c1"># Recalcular porcentajes</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_Hombres&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Hombres_abs&#39;</span><span class="p">]</span>   <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_Mujeres&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Mujeres_abs&#39;</span><span class="p">]</span>   <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_0_14&#39;</span><span class="p">]</span>    <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pob_0_14&#39;</span><span class="p">]</span>      <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_15_44&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pob_15_44&#39;</span><span class="p">]</span>     <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_45_64&#39;</span><span class="p">]</span>   <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pob_45_64&#39;</span><span class="p">]</span>     <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_65_plus&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pob_65_plus&#39;</span><span class="p">]</span>   <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">]</span>  <span class="o">=</span> <span class="p">(</span><span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Pob_Urbana&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">/</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">])</span> <span class="o">*</span> <span class="mi">100</span>
+
+<span class="c1"># Agregar nombre canónico del departamento</span>
+<span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">DEPT_COD_A_NOMBRE</span><span class="p">)</span>
+<span class="n">df_dep_agg</span> <span class="o">=</span> <span class="n">df_dep_agg</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;cod_dane_dep&#39;</span><span class="p">:</span> <span class="s1">&#39;cod_dane&#39;</span><span class="p">})</span>
+
+<span class="n">COLS_DEP</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;cod_dane&#39;</span><span class="p">,</span> <span class="s1">&#39;Departamento&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">,</span> <span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_Urbano&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;Pct_Hombres&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_Mujeres&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_0_14&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_15_44&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_45_64&#39;</span><span class="p">,</span> <span class="s1">&#39;Pct_65_plus&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+<span class="n">df_dep_final</span> <span class="o">=</span> <span class="n">df_dep_agg</span><span class="p">[</span><span class="n">COLS_DEP</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Dataset departamental: </span><span class="si">{</span><span class="n">df_dep_final</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Departamentos únicos: </span><span class="si">{</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Ejemplo:&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_dep_final</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Dataset departamental: (165, 11)
+Departamentos únicos: 33
+
+Ejemplo:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>cod_dane</th>
+      <th>Departamento</th>
+      <th>Año</th>
+      <th>Poblacion_Total</th>
+      <th>Pct_Urbano</th>
+      <th>Pct_Hombres</th>
+      <th>Pct_Mujeres</th>
+      <th>Pct_0_14</th>
+      <th>Pct_15_44</th>
+      <th>Pct_45_64</th>
+      <th>Pct_65_plus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2020</td>
+      <td>6642072.0</td>
+      <td>78.128948</td>
+      <td>48.514786</td>
+      <td>51.485214</td>
+      <td>21.913734</td>
+      <td>46.555126</td>
+      <td>21.443324</td>
+      <td>10.087816</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2021</td>
+      <td>6721140.0</td>
+      <td>78.291093</td>
+      <td>48.530458</td>
+      <td>51.469542</td>
+      <td>21.484956</td>
+      <td>46.804962</td>
+      <td>21.442374</td>
+      <td>10.267708</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2022</td>
+      <td>6777249.0</td>
+      <td>78.435218</td>
+      <td>48.538588</td>
+      <td>51.461412</td>
+      <td>21.059445</td>
+      <td>46.958493</td>
+      <td>21.500863</td>
+      <td>10.481200</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2023</td>
+      <td>6826125.0</td>
+      <td>78.573510</td>
+      <td>48.552012</td>
+      <td>51.447988</td>
+      <td>20.646311</td>
+      <td>47.011884</td>
+      <td>21.600029</td>
+      <td>10.741775</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>05</td>
+      <td>Antioquia</td>
+      <td>2024</td>
+      <td>6880799.0</td>
+      <td>78.533249</td>
+      <td>48.570856</td>
+      <td>51.429144</td>
+      <td>20.236661</td>
+      <td>46.977902</td>
+      <td>21.719222</td>
+      <td>11.066215</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="validacion-del-dataset-departamental">
+<h2>16. Validación del dataset departamental<a class="headerlink" href="#validacion-del-dataset-departamental" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=== VALIDACIÓN DEPARTAMENTAL ===</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Departamentos por año:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">año</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()):</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">df_dep_final</span><span class="p">[</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">año</span><span class="p">][</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">año</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Departamento nulos: </span><span class="si">{</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Poblacion_Total nulos: </span><span class="si">{</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="c1"># Spot check</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Spot check departamentos:&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">cod</span><span class="p">,</span> <span class="n">nombre_esp</span><span class="p">,</span> <span class="n">pob_min</span> <span class="ow">in</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s2">&quot;05&quot;</span><span class="p">,</span> <span class="s2">&quot;Antioquia&quot;</span><span class="p">,</span>    <span class="mi">6_000_000</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;11&quot;</span><span class="p">,</span> <span class="s2">&quot;Bogotá, D.C.&quot;</span><span class="p">,</span> <span class="mi">7_000_000</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;76&quot;</span><span class="p">,</span> <span class="s2">&quot;Valle del Cauca&quot;</span><span class="p">,</span> <span class="mi">4_000_000</span><span class="p">),</span>
+<span class="p">]:</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">df_dep_final</span><span class="p">[</span>
+        <span class="p">(</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;cod_dane&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">cod</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">df_dep_final</span><span class="p">[</span><span class="s1">&#39;Año&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2020</span><span class="p">)</span>
+    <span class="p">]</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">r</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">ok_nombre</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">nombre_esp</span>
+        <span class="n">ok_pob</span>    <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">pob_min</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">cod</span><span class="si">}</span><span class="s2"> — </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;Departamento&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2"> | Pob2020=</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">&#39;Poblacion_Total&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">,.0f</span><span class="si">}</span><span class="s2"> | &quot;</span>
+              <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39;OK&#39;</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">ok_nombre</span><span class="w"> </span><span class="ow">and</span><span class="w"> </span><span class="n">ok_pob</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">&#39;REVISAR&#39;</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== VALIDACIÓN DEPARTAMENTAL ===
+
+Departamentos por año:
+  2020: 33
+  2021: 33
+  2022: 33
+  2023: 33
+  2024: 33
+
+Departamento nulos: 0
+Poblacion_Total nulos: 0
+
+Spot check departamentos:
+  05 — Antioquia | Pob2020=6,642,072 | OK
+  11 — Bogotá, D.C. | Pob2020=7,717,564 | OK
+  76 — Valle del Cauca | Pob2020=4,598,318 | OK
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="guardar-archivos-procesados">
+<h2>17. Guardar archivos procesados<a class="headerlink" href="#guardar-archivos-procesados" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_mun_final</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">RUTA_PROCESSED</span> <span class="o">/</span> <span class="s2">&quot;poblacion_municipal_2020_2024.csv&quot;</span><span class="p">,</span>     <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">df_dep_final</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">RUTA_PROCESSED</span> <span class="o">/</span> <span class="s2">&quot;poblacion_departamental_2020_2024.csv&quot;</span><span class="p">,</span>  <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Archivos guardados en: </span><span class="si">{</span><span class="n">RUTA_PROCESSED</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  poblacion_municipal_2020_2024.csv:    </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df_mun_final</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> filas, </span><span class="si">{</span><span class="n">df_mun_final</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> cols&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  poblacion_departamental_2020_2024.csv: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df_dep_final</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> filas, </span><span class="si">{</span><span class="n">df_dep_final</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> cols&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Archivos guardados en: C:\Users\johan\OneDrive - Universidad del Norte\Escritorio\proyecto universidad\Cac Actualizado\datos listos\processed
+  poblacion_municipal_2020_2024.csv:    5,615 filas, 13 cols
+  poblacion_departamental_2020_2024.csv: 165 filas, 11 cols
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="resumen-de-columnas-y-tipos">
+<h2>18. Resumen de columnas y tipos<a class="headerlink" href="#resumen-de-columnas-y-tipos" title="Permalink to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Municipal:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_mun_final</span><span class="o">.</span><span class="n">dtypes</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Departamental:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df_dep_final</span><span class="o">.</span><span class="n">dtypes</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Municipal:
+cod_dane            object
+Municipio           object
+cod_dane_dep        object
+Departamento        object
+Año                  int64
+Poblacion_Total    float64
+Pct_Urbano         float64
+Pct_Hombres        float64
+Pct_Mujeres        float64
+Pct_0_14           float64
+Pct_15_44          float64
+Pct_45_64          float64
+Pct_65_plus        float64
+
+Departamental:
+cod_dane            object
+Departamento        object
+Año                  int64
+Poblacion_Total    float64
+Pct_Urbano         float64
+Pct_Hombres        float64
+Pct_Mujeres        float64
+Pct_0_14           float64
+Pct_15_44          float64
+Pct_45_64          float64
+Pct_65_plus        float64
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+                <footer class="bd-footer-article">
+                  
+<div class="footer-article-items footer-article__inner">
+  
+    <div class="footer-article-item"><!-- Previous / next buttons -->
+<div class="prev-next-area">
+</div></div>
+  
+</div>
+
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#archivos-de-entrada">Archivos de entrada</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#archivos-de-salida-data-processed">Archivos de salida (<code class="docutils literal notranslate"><span class="pre">data/processed/</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#variables-producidas">Variables producidas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#notas-de-implementacion">Notas de implementación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuracion">1. Configuración</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#librerias">2. Librerías</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diccionario-de-departamentos">3. Diccionario de departamentos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-y-exploracion-inicial">4. Carga y exploración inicial</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#renombrar-columnas-de-identificacion">5. Renombrar columnas de identificación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#filtrar-anos-20202024-y-area-total">6. Filtrar: años 2020–2024 y área Total</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estandarizar-cod-dane-a-6-digitos">7. Estandarizar <code class="docutils literal notranslate"><span class="pre">cod_dane</span></code> a 6 dígitos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-estructural-de-cod-dane">8. Validación estructural de <code class="docutils literal notranslate"><span class="pre">cod_dane</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#poblacion-total">9. Población total</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#porcentaje-de-sexo">10. Porcentaje de sexo</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#grupos-etarios">11. Grupos etarios</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#porcentaje-de-poblacion-urbana">12. Porcentaje de población urbana</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-municipal-final">13. Dataset municipal final</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-del-dataset-municipal">14. Validación del dataset municipal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#agregacion-departamental">15. Agregación departamental</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-del-dataset-departamental">16. Validación del dataset departamental</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#guardar-archivos-procesados">17. Guardar archivos procesados</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-columnas-y-tipos">18. Resumen de columnas y tipos</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Joan Díaz
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  <p class="copyright">
+    
+      © Copyright 2022.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=e353d410970836974a52"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
