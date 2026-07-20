@@ -380,7 +380,6 @@ document.write(`
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estructura-del-objetivo">Estructura del objetivo</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#advertencia-de-diseno-verificada-sobre-los-datos">Advertencia de diseño, verificada sobre los datos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuracion">0. Configuración</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-de-insumos">1. Carga de insumos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#caracterizacion-del-riesgo-relativo-estimado">2. Caracterización del riesgo relativo estimado</a></li>
@@ -413,11 +412,6 @@ document.write(`
 <h2>Estructura del objetivo<a class="headerlink" href="#estructura-del-objetivo" title="Permalink to this heading">#</a></h2>
 <p><strong>(a) Conglomerados territoriales.</strong> Se aplica Moran local (LISA) sobre el <strong>riesgo relativo suavizado</strong> del BYM2, no sobre las tasas crudas. Esta es la diferencia sustantiva frente a la sección 3.6 del manuscrito: las tasas crudas municipales son inestables cuando el denominador es pequeño (algo ya advertido en 3.2 con los casos de Guacamayas y Contratación), mientras que el RR del BYM2 ya incorpora suavizado espacial y estabilización bayesiana. Los conglomerados que se identifiquen aquí tienen, por tanto, un respaldo inferencial que los de 3.6 no tenían.</p>
 <p><strong>(b) Brechas de gestión.</strong> Se cruza la probabilidad posterior de exceso de riesgo, <code class="docutils literal notranslate"><span class="pre">P(RR&gt;1)</span></code>, con los índices IGN de gestión clínica.</p>
-</section>
-<section id="advertencia-de-diseno-verificada-sobre-los-datos">
-<h2>Advertencia de diseño, verificada sobre los datos<a class="headerlink" href="#advertencia-de-diseno-verificada-sobre-los-datos" title="Permalink to this heading">#</a></h2>
-<p>La formulación intuitiva de una “brecha” —municipios con alto riesgo y mala gestión— produce en estos datos un grupo casi vacío (aproximadamente 5 municipios). Esto <strong>no es un fallo del análisis: es una consecuencia directa del hallazgo central del estudio.</strong> Como el riesgo registrado y la gestión registrada están positivamente correlacionados por el sesgo de captura diagnóstica (Spearman rho = 0,553 entre RR de mortalidad e IGN_proceso), los municipios con peor gestión registrada tienden a ser los que también registran menos muertes — no porque estén mejor, sino porque capturan menos.</p>
-<p>Por eso la tipología de este notebook se construye e interpreta sobre la matriz completa de cruce, y no sobre una sola celda de “prioridad”. El grupo numéricamente dominante y epidemiológicamente más relevante es el opuesto al intuitivo: municipios con bajo riesgo registrado <strong>y</strong> baja gestión registrada, que bajo el marco de captura diagnóstica son candidatos a subregistro, no a buen desempeño.</p>
 </section>
 <section id="configuracion">
 <h2>0. Configuración<a class="headerlink" href="#configuracion" title="Permalink to this heading">#</a></h2>
@@ -656,7 +650,6 @@ Guardado: conteos_por_umbral_probabilidad_oe5.csv  (6 filas)
 <h2>3. Conglomerados territoriales (LISA sobre el riesgo relativo suavizado)<a class="headerlink" href="#conglomerados-territoriales-lisa-sobre-el-riesgo-relativo-suavizado" title="Permalink to this heading">#</a></h2>
 <p>Se construye el grafo de contigüidad Queen sobre la geometría sin simplificar, igual que en el notebook 11, y se aplica Moran local sobre <code class="docutils literal notranslate"><span class="pre">RR_mortalidad</span></code> y <code class="docutils literal notranslate"><span class="pre">RR_prevalencia</span></code>.</p>
 <p><strong>Nota sobre las islas:</strong> San Andrés y Providencia no tienen vecinos de contigüidad, por lo que su estadístico local no está definido. Se marcan explícitamente en la salida en lugar de excluirlas en silencio.</p>
-<p><strong>Nota sobre comparaciones múltiples:</strong> el notebook 10 dejó abierta la decisión de corregir o no por comparaciones múltiples en LISA. Aquí se reportan <strong>ambos</strong> conteos —sin corrección y con corrección de Benjamini-Hochberg (FDR)— para que la decisión quede documentada con evidencia y no por omisión. Con más de mil pruebas simultáneas, alrededor del 5% de los municipios saldría “significativo” solo por azar si no se corrige.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">try</span><span class="p">:</span>
@@ -1392,7 +1385,6 @@ Ruta: /content/drive/MyDrive/cac proyecto/outputs_oe5
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estructura-del-objetivo">Estructura del objetivo</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#advertencia-de-diseno-verificada-sobre-los-datos">Advertencia de diseño, verificada sobre los datos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuracion">0. Configuración</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-de-insumos">1. Carga de insumos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#caracterizacion-del-riesgo-relativo-estimado">2. Caracterización del riesgo relativo estimado</a></li>
